@@ -1,13 +1,12 @@
 # Activities
 
 * add_sentences
-  * :white_check_mark:  If I don't have any language yet in my profile, I see the warning that tells me to add a language.
-  * :white_check_mark:  If I have one or more language, I see the form to add a sentence.
-  * :white_check_mark:  I can add a new sentence and it appears as expected in the "Sentences added" block. 
+  * :warning: We actually don't use this... Or do we?
 * adopt_sentences
   * :white_check_mark:  The filter "Filter by language" displays orphan sentences in selected language.
 * improve_sentences
-  * :x: There's an error `Notice (8): Undefined index: Tag [APP/Model/Tag.php, line 239]`. The links to the tags (@change, @check, etc) are missing a parameter.
+  * :white_check_mark: Page is displayed properly.
+  * :warning: But if testing from an empty database, this page will not have the correct links because the tags are not initialized in the tags table.
 * translate_sentences
   * :white_check_mark:  "Search for untranslated sentences" redirects to correct search results URL. The search seems to not be working though.
   * :white_check_mark:  "Display random sentences" redirects properly to page with random sentences.
@@ -22,8 +21,7 @@
   * :white_check_mark:  Page shows up properly when there's no audio.
   * :grey_question: Currently cannot test when there's audio.
 * save_settings
-  * :x: Leads to a "Database Error" when trying to save with an owner. It messes up every page where the sentence is displayed.
-  * :x: Doesn't save when just selected "yes" without entering an owner.
+  * :grey_question: Currently cannot test.
 
 
 # Autocompletions
@@ -59,7 +57,9 @@
 # Favorites
 
 * of_user
-  * :x: All the favorited sentences show up as "Sentence #{id} has been deleted."
+  * :white_check_mark: Favorites are displayed properly.
+  * :white_check_mark: I can remove a favorite.
+  * :warning: I cannot undo after removing. But this bug exists in prod as well.
 * add_favorite
   * :white_check_mark:  Favorite is added properly.
 * remove_favorite
@@ -77,9 +77,11 @@
 # Links
 
 * add
-  * :x: 400 Bad request
+  * :white_check_mark: Link is added, and translations are properly refreshed.
 * delete
-  * :x: 400 Bad request
+  * :white_check_mark: Link is removed, and translations are properly refreshed.
+
+:warning: For these to work, had to fix LinksController.php (line 64): `$this->render('/sentences/translations_group');`
 
 
 # Pages
@@ -88,13 +90,13 @@
   * :white_check_mark:  Page for non-authenticated users is displayed properly.
   * :white_check_mark:  Page for authenticated users is displayed properly.
 * contribute
-  * :x: The block "How can you contribute" is missing text.
+  * :white_check_mark: Page is displayed properly.
 * about
   * :white_check_mark:  Page is displayed properly.
 * contact
   * :white_check_mark:  Page is displayed properly.
 * help
-  * :x: Text is missing here and there.
+  * :white_check_mark: Page is displayed properly.
 * downloads
   * :white_check_mark:  Page is displayed properly.
 * terms_of_use
@@ -102,7 +104,7 @@
 * faq
   * :white_check_mark:  Redirects to wiki page.
 * donate
-  * :x: Text is missing oin "How to donate".
+  * :white_check_mark: Page is displayed properly.
 
 
 # PrivateMessages
@@ -161,7 +163,7 @@
   * :white_check_mark:  Redirects to sentence's page as expected... but do we ever use this?
 * save
   * :white_check_mark:  Comment is saved properly when no notification needs to be sent.
-  * :grey_question: `Fatal Error` when notifications needs to be sent, but that's maybe due to config.
+  * :white_check_mark: Coment is saved properly when notification needs to be sent.
 * edit
   * :white_check_mark:  Editing comment works as expected.
 * delete_comment
@@ -169,7 +171,7 @@
 * of_user
   * :white_check_mark:  Page is displayed properly.
 * on_sentences_of_user
-  * :grey_question: Currently can't really be tested.
+  * :white_check_mark: Page is displayed properly.
 * hide_message
   * :white_check_mark:  Hiding comment works as expected.
 * unhide_message
@@ -179,10 +181,18 @@
 # Sentences
 
 * index
+  * :white_check_mark: Redirects properly to a random sentence.
 * show
+  * :white_check_mark: Page is displayed properly.
 * go_to_sentence
+  * :x: Doesn't go to requested sentence. Goes instead to a random sentence.
 * add
+  * :white_check_mark:  If I don't have any language yet in my profile, I see the warning that tells me to add a language.
+  * :white_check_mark:  If I have one or more language, I see the form to add a sentence.
+  * :white_check_mark:  I can add a new sentence and it appears as expected in the "Sentences added" block. 
 * delete
+  * :white_check_mark: Deleting a sentence without translations works properly.
+  * :white_check_mark: Deleting a sentence with translations works properly (can only be done by admin).
 * add_an_other_sentence
   * :white_check_mark:  I can a new sentence from activities/add_sentences.
 * edit_sentence
@@ -194,39 +204,70 @@
 * save_translation
   * :warning: I have some warnings when adding a translation to a sentence. The translation is still added properly.
 * search
+  * :x: Query params are not taken into account. Search returns all sentences.
 * advanced_search
+  * :white_check_mark: Advanced search form is displayed properly.
 * show_all_in
   * :white_check_mark:  The filter "Sentences in" show correctly sentences in selected language.
   * :white_check_mark:  The filter "Show translations in" shows correctly translations in given language.
   * :grey_question: The filter "Only sentences with audio" could not be tested.
 * random
+  * :white_check_mark: Random sentence is returned.
 * several_random_sentences
+  * :warning: There's just some warning
+  * :white_check_mark: Otherwise random sentences are displayed properly. 
 * of_user
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Sorting works.
+  * :white_check_mark: "Filter by language" works.
 * change_language
+  * :white_check_mark: Changing the langauge of a sentence works.
 * get_neighbors_for_ajax
+  * :white_check_mark: Sentence id's for "next" and "previous" works.
 * import
   * :white_check_mark:  Page shows the forms as expected.
 * with_audio
+  * :white_check_mark: Redirects as expected to audio/index.
 * edit_correctness
+  * :white_check_mark: Changing correctness works.
 * edit_audio
+  * :x: Leads to a "Database Error" when trying to save with an owner. It messes up every page where the sentence is displayed.
+  * :x: Doesn't save when just selected "yes" without entering an owner.
 
 
 # SentencesLists
 
 * index
+  * :grey_question: Currently cannot test.
 * collaborative
+  * :grey_question: Currently cannot test.
 * show
+  * :white_check_mark: Page is displayed properly when list is empty.
+  * :white_check_mark: Sorting works.
 * add
+  * :white_check_mark: Creating a list works
 * save_name
+  * :x: 400 Bad request
 * delete
+  * :white_check_mark: Deleting a list works.
 * add_sentence_to_list
+  * :white_check_mark: Adding an existing sentence to list works.
 * remove_sentence_from_list
+  * :warning: Getting some error when removing a sentence. The sentence is still removed.
 * of_user
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Sorting works.
+  * :x: Search doesn't work.
 * add_new_sentence_to_list
+  * :x: 400 Bad request
 * set_as_public
+  * :warning: I think we don't use this anymore.
 * set_option
+  * :x: 400 Bad request
 * download
+  * :white_check_mark: Page is displayed properly.
 * export_to_csv
+  * :x: The request has been black-holed
 
 
 # Sinograms
@@ -242,20 +283,37 @@
 # Stats
 
 * sentences_by_language
+  * :white_check_mark: Page is displayed properly.
+  * :x: Note to self: SQL script to update language stats is broken due to removal of hasaudio.
 * users_languages
+  * :white_check_mark: Page is displayed properly.
 * native_speakers
+  * :white_check_mark: Page is displayed properly.
 
 
 # Tags
 
 * add_tag_post
+  * :x: 400 Bad request
 * add_tag
+  * :white_check_mark: Tag is added properly.
 * view_all
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Sorting works.
+  * :x: Search doesn't work. There's some error `Notice (8): Indirect modification of overloaded property TagsController::$paginate has no effect [APP/Controller/TagsController.php, line 175]`
 * remove_tag_from_sentence
+  * :white_check_mark: Tag is removed properly.
 * remove_tag_of_sentence_from_tags_show
+  * :white_check_mark: Tag is removed properly.
 * show_sentences_with_tag
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Sorting works.
+  * :white_check_mark: Filter works.
 * for_moderators
+  * :white_check_mark: Page is displayed properly when no sentences.
+  * :grey_question: Currently cannot test with sentences tagged two weeks ago or more.
 * search
+  * :white_check_mark: Redirects as expected to tags/view_all.
 
 
 # Tools
@@ -298,14 +356,21 @@
   * :white_check_mark:  Page is displayed properly.
 * edit
 * delete
+  * :white_check_mark:  User is deleted properly.
 * login
+  * :white_check_mark: Login page is displayed properly.
 * check_login
+  * :white_check_mark: Logging in works.
 * logout
+  * :white_check_mark: Logging out works.
 * register
+  * :white_check_mark: Page is displayed properly.
+  * :x: Frontend validation of username and email is not working but it's still possible to submit and a user is still created even if some fields are red when submitting.
 * new_password
 * search
 * show
 * all
+  * :white_check_mark: Page is displayed properly.
 * check_username
 * check_email
 * for_language
@@ -314,8 +379,9 @@
 # UsersLanguages
 
 * save
+  * :x: The request has been black-holed
 * delete
-
+  * :white_check_mark: Language is removed properly.
 
 # Vocabulary
 
