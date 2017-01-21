@@ -273,11 +273,18 @@
 # Sinograms
 
 * index
+  * Note: This is mapped to `/tools/search_hanzi_kanji`
+  * :x: Some texts are missing.
 * search
+  * :x: 400 Bad request
 * explode
+  * :x: 400 Bad request 
 * load_sinogram_informations
+  * :grey_question: Can't test.
 * load_example_sentence
+  * :grey_question: Can't test.
 * load_radicals
+  * :grey_question: Not sure how to test.
 
 
 # Stats
@@ -319,19 +326,31 @@
 # Tools
 
 * index
-* romaji_furigana
+  * :x: Description of each tool is missing.
 * furigana
+  * :warning: `Strict (2048): Non-static method DOMDocument::loadXML() should not be called statically, assuming $this from incompatible context`
+  * :white_check_mark: Generation of furigana works fine otherwise.
 * conversion_simplified_traditional_chinese
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Conversion seems to work.
 * pinyin_converter
+  * :white_check_mark: Page is displayed properly.
+  * :x: When submitting: `The request has been black-holed`
 * shanghainese_to_ipa
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Conversion seems to work.
 
 
 # Transcriptions
 
 * view
+  * :grey_question: I'm not sure what this does.
 * reset
+  * :grey_question: Can't test.
 * save
+  * :x: 400 Bad request
 * of
+  * :grey_question: Can't test.
 
 
 # User
@@ -339,11 +358,15 @@
 * profile
   * :white_check_mark:  Profile is displayed properly.
 * save_image
+  * :white_check_mark: Uploading a profile pic works.
 * remove_image
+  * :white_check_mark: Removing profile pic works.
 * save_basic
   * :white_check_mark:  Saving name, country, birthday, homepage, description works properly.
 * save_settings
+  * :x: The request has been black-holed
 * save_password
+  * :white_check_mark: Saving password works.
 * edit_profile
   * :white_check_mark:  Page is displayed properly.
 * settings
@@ -365,15 +388,25 @@
   * :white_check_mark: Logging out works.
 * register
   * :white_check_mark: Page is displayed properly.
-  * :x: Frontend validation of username and email is not working but it's still possible to submit and a user is still created even if some fields are red when submitting.
+  * :white_check_mark: I managed to register. I previously had errors in but I cannot reproduce them anymore.
+  * :x: Password is not hashed when saved in database. (Am I missing some config?)
 * new_password
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Password is reset.
+  * :grey_question: Didn't test if email is properly sent.
 * search
+  * :white_check_mark: Searching by username works.
 * show
+  * :x: Titles for each section are missing (Comments, Wall messages).
+  * :warning: There are some warnings regarding the sentences. The latest sentences of the user are not displayed. This problem already exists on prod.
 * all
   * :white_check_mark: Page is displayed properly.
 * check_username
+  * :white_check_mark: Checking if username already exists works.
 * check_email
+  * :white_check_mark: Checking if email already exists works.
 * for_language
+  * :white_check_mark: Page is displayed properly.
 
 
 # UsersLanguages
@@ -386,11 +419,18 @@
 # Vocabulary
 
 * of
+  * :grey_question: Can't test.
 * add
+  * :white_check_mark: Page is displayed properly.
 * add_sentences
+  * :x: There's a text missing, below the title it should say `Only vocabulary items that have less than 10 sentences are displayed here.`
+  * :grey_question: Can't test case when there are vocabulary items.
 * save
+  * :x: 400 Bad request
 * remove
+  * :grey_question: Can't test.
 * save_sentence
+  * :grey_question: Can't test.
 
 
 # Wall
