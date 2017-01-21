@@ -1,3 +1,19 @@
+# Priorities
+
+* [Users.register](#users)
+* User.save_settings
+* UsersLanguages.save
+* Sentences.search
+* Sentences.edit_sentence
+* Tags.add_tag_post
+* PrivateMessages.send
+* Wall.index
+* Wall.save_inside
+* SentencesLists.set_option
+
+-------
+-------
+
 # Activities
 
 * add_sentences
