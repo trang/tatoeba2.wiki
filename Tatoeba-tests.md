@@ -4,7 +4,6 @@
 * [User.save_settings](#user)
 * [UsersLanguages.save](#userslanguages)
 * [Sentences.search](#sentences)
-* [Sentences.edit_sentence](#sentences)
 * [Tags.add_tag_post](#tags)
 * [PrivateMessages.send](#privatemessages)
 * [Wall.index](#wall)
@@ -212,7 +211,7 @@
 * add_an_other_sentence
   * :white_check_mark:  I can a new sentence from activities/add_sentences.
 * edit_sentence
-  * :x: Editing a sentence returns a 400 Bad request.
+  * :white_check_mark: Edited sentence is saved and logged properly.
 * adopt
   * :white_check_mark:  I can adopt an orphan sentence.
 * let_go
@@ -405,7 +404,9 @@
 * register
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: I managed to register. I previously had errors in but I cannot reproduce them anymore.
-  * :x: Password is not hashed when saved in database. (Am I missing some config?)
+  * :white_check_mark: The new user is created properly in database.
+  * :white_check_mark: After registration, the user is redirected to the homepage.
+  * :x: After registration, the user should be logged in automatically, but is not.
 * new_password
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Password is reset.
