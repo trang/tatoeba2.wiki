@@ -1,15 +1,15 @@
 # Priorities
 
 * [Users.register](#users)
-* User.save_settings
-* UsersLanguages.save
-* Sentences.search
-* Sentences.edit_sentence
-* Tags.add_tag_post
-* PrivateMessages.send
-* Wall.index
-* Wall.save_inside
-* SentencesLists.set_option
+* [User.save_settings](#user)
+* [UsersLanguages.save](#userslanguages)
+* [Sentences.search](#sentences)
+* [Sentences.edit_sentence](#sentences)
+* [Tags.add_tag_post](#tags)
+* [PrivateMessages.send](#privatemessages)
+* [Wall.index](#wall)
+* [Wall.save_inside](#wall)
+* [SentencesLists.set_option](#sentenceslists)
 
 -------
 -------
