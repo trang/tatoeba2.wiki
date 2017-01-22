@@ -78,7 +78,7 @@
 * of_user
   * :white_check_mark: Favorites are displayed properly.
   * :white_check_mark: I can remove a favorite.
-  * :warning: I cannot undo after removing. But this bug exists in prod as well.
+  * :white_check_mark: I can undo after removing.
 * add_favorite
   * :white_check_mark:  Favorite is added properly.
 * remove_favorite
@@ -221,7 +221,7 @@
 * let_go
   * :white_check_mark:  I can unadopt a sentence I have added.
 * save_translation
-  * :warning: I have some warnings when adding a translation to a sentence. The translation is still added properly.
+  * :white_check_mark: The translation is added properly.
 * search
   * :x: Query params are not taken into account. Search returns all sentences.
 * advanced_search
@@ -233,7 +233,6 @@
 * random
   * :white_check_mark: Random sentence is returned.
 * several_random_sentences
-  * :warning: There's just some warning
   * :white_check_mark: Otherwise random sentences are displayed properly. 
 * of_user
   * :white_check_mark: Page is displayed properly.
@@ -345,7 +344,7 @@
 # Tools
 
 * index
-  * :x: Description of each tool is missing.
+  * :white_check_mark: Page is displayed properly.
 * furigana
   * :warning: `Strict (2048): Non-static method DOMDocument::loadXML() should not be called statically, assuming $this from incompatible context`
   * :white_check_mark: Generation of furigana works fine otherwise.
@@ -419,8 +418,7 @@
 * search
   * :white_check_mark: Searching by username works.
 * show
-  * :x: Titles for each section are missing (Comments, Wall messages).
-  * :warning: There are some warnings regarding the sentences. The latest sentences of the user are not displayed. This problem already exists on prod.
+  * :white_check_mark: Page is displayed properly.
 * all
   * :white_check_mark: Page is displayed properly.
 * check_username
