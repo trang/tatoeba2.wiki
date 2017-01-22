@@ -445,7 +445,6 @@
 * add
   * :white_check_mark: Page is displayed properly.
 * add_sentences
-  * :x: There's a text missing, below the title it should say `Only vocabulary items that have less than 10 sentences are displayed here.`
   * :grey_question: Can't test case when there are vocabulary items.
 * save
   * :x: 400 Bad request
