@@ -1,17 +1,21 @@
 # Priorities
 
-* [Users.register](#users)
 * [User.save_settings](#user)
-* [UsersLanguages.save](#userslanguages)
+  * :x: Settings are not applied. For instance when "Hide random sentence" is checked, the random sentence still shows up on homepage.
 * [Sentences.search](#sentences)
+  * :x: Query params are not taken into account. Search returns all sentences.
 * [Tags.add_tag_post](#tags)
-* [PrivateMessages.send](#privatemessages)
+  * :x: 400 Bad request
 * [Wall.index](#wall)
+  * :x: Cannot reply to a thread from index page. Clicking on "reply" does nothing.
 * [Wall.save_inside](#wall)
+  * :x: 400 Bad request
 * [SentencesLists.set_option](#sentenceslists)
+  * :x: 400 Bad request
 
 -------
 -------
+
 
 # Activities
 
@@ -96,8 +100,6 @@
 * delete
   * :white_check_mark: Link is removed, and translations are properly refreshed.
 
-:warning: For these to work, had to fix LinksController.php (line 64): `$this->render('/sentences/translations_group');`
-
 
 # Pages
 
@@ -128,19 +130,21 @@
   * :white_check_mark:  Redirects to inbox.
 * folder
   * :white_check_mark:  Each folder shows correct title.
-  * :grey_question: Currently can't test if content is displayed properly.
+  * :warning: In Inbox and Trash: `Undefined index: draft_recpts`
 * send
-  * :x: `The request has been black-holed`
+  * :white_check_mark: Private message is saved properly when "Send".
+  * :x: Saving as draft doesn't work.
 * show
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: Page is properly displayed.
 * empty_folder
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: All PM's in trash are deleted.
 * delete
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: PM is moved to Trash.
 * restore
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: PM is restored properly for "Inbox" messages.
+  * :x: PM is not restored for "Sent" messages.
 * mark
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: Marking as unread works.
 * write
   * :white_check_mark:  Form to write private message is displayed properly.
 
@@ -379,7 +383,8 @@
 * save_basic
   * :white_check_mark:  Saving name, country, birthday, homepage, description works properly.
 * save_settings
-  * :x: The request has been black-holed
+  * :white_check_mark: Settings are properly saved.
+  * :x: Settings are not applied. For instance when "Hide random sentence" is checked, the random sentence still shows up on homepage.
 * save_password
   * :white_check_mark: Saving password works.
 * edit_profile
@@ -406,7 +411,7 @@
   * :white_check_mark: I managed to register. I previously had errors in but I cannot reproduce them anymore.
   * :white_check_mark: The new user is created properly in database.
   * :white_check_mark: After registration, the user is redirected to the homepage.
-  * :x: After registration, the user should be logged in automatically, but is not.
+  * :white_check_mark: After registration, the user is automatically logged in.
 * new_password
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Password is reset.
@@ -429,7 +434,7 @@
 # UsersLanguages
 
 * save
-  * :x: The request has been black-holed
+  * :white_check_mark: Language is created/edited properly.
 * delete
   * :white_check_mark: Language is removed properly.
 
