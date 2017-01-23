@@ -8,8 +8,6 @@
   * :x: 400 Bad request
 * [Wall.index](#wall)
   * :x: Cannot reply to a thread from index page. Clicking on "reply" does nothing.
-* [Wall.save_inside](#wall)
-  * :x: 400 Bad request
 * [SentencesLists.set_option](#sentenceslists)
   * :x: 400 Bad request
 
@@ -455,13 +453,12 @@
 # Wall
 
 * index
-  * :white_check_mark:  Page is displayed properly when there's no replies to a message.
-  * :grey_question: Cannot test what it looks like when there are replies.
+  * :white_check_mark:  Page is displayed properly.
   * :x: Cannot reply to a thread from index page. Clicking on "reply" does nothing.
 * save
   * :white_check_mark:  Posting a new message works properly.
 * save_inside
-  * :x: 400 Bad request
+  * :white_check_mark: Reply is saved properly.
 * edit
   * :white_check_mark:  Editing a message works.
 * delete_message
@@ -469,9 +466,8 @@
 * update_thread_date
   * :grey_question: Currently cannot test.
 * show_message
-  * :white_check_mark:  Page is displayed properly when there's no replies to a message.
+  * :white_check_mark:  Page is displayed properly.
   * :white_check_mark:  Clicking on "reply" works from here, contrary to the index page.
-  * :grey_question: Cannot test what it looks like when there are replies.
 * messages_of_user
   * :white_check_mark:  Page is displayed properly.
 * hide_message
