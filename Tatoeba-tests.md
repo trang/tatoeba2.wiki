@@ -4,12 +4,8 @@
   * :x: Settings are not applied. For instance when "Hide random sentence" is checked, the random sentence still shows up on homepage.
 * [Sentences.search](#sentences)
   * :x: Query params are not taken into account. Search returns all sentences.
-* [Tags.add_tag_post](#tags)
-  * :x: 400 Bad request
 * [Wall.index](#wall)
   * :x: Cannot reply to a thread from index page. Clicking on "reply" does nothing.
-* [SentencesLists.set_option](#sentenceslists)
-  * :x: 400 Bad request
 
 -------
 -------
@@ -17,8 +13,6 @@
 
 # Activities
 
-* add_sentences
-  * :warning: We actually don't use this... Or do we?
 * adopt_sentences
   * :white_check_mark:  The filter "Filter by language" displays orphan sentences in selected language.
 * improve_sentences
@@ -254,32 +248,36 @@
 # SentencesLists
 
 * index
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Sorting works.
 * collaborative
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Sorting works.
 * show
-  * :white_check_mark: Page is displayed properly when list is empty.
+  * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
 * add
   * :white_check_mark: Creating a list works
 * save_name
-  * :x: 400 Bad request
+  * :white_check_mark: Edited name is saved properly.
 * delete
   * :white_check_mark: Deleting a list works.
 * add_sentence_to_list
   * :white_check_mark: Adding an existing sentence to list works.
 * remove_sentence_from_list
-  * :warning: Getting some error when removing a sentence. The sentence is still removed.
+  * :white_check_mark: The sentence is removed.
+  * :warning: But there's a warning `array_map(): Argument #2 should be an array [APP/Model/Behavior/SphinxBehavior.php, line 267]`.
 * of_user
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
   * :x: Search doesn't work.
 * add_new_sentence_to_list
-  * :x: 400 Bad request
+  * :white_check_mark: New sentence is added properly.
 * set_as_public
   * :warning: I think we don't use this anymore.
 * set_option
-  * :x: 400 Bad request
+  * :white_check_mark: Options are saved properly.
+  * :x: Inactive lists ("Who can add/remove sentences" -> "No one") not working. The option is saved, but is not applied: the user can still add sentences to the list.
 * download
   * :white_check_mark: Page is displayed properly.
 * export_to_csv
@@ -317,7 +315,7 @@
 # Tags
 
 * add_tag_post
-  * :x: 400 Bad request
+  * :white_check_mark: Tag is added properly.
 * add_tag
   * :white_check_mark: Tag is added properly.
 * view_all
@@ -344,7 +342,6 @@
 * index
   * :white_check_mark: Page is displayed properly.
 * furigana
-  * :warning: `Strict (2048): Non-static method DOMDocument::loadXML() should not be called statically, assuming $this from incompatible context`
   * :white_check_mark: Generation of furigana works fine otherwise.
 * conversion_simplified_traditional_chinese
   * :white_check_mark: Page is displayed properly.
@@ -453,7 +450,8 @@
 # Wall
 
 * index
-  * :white_check_mark:  Page is displayed properly.
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: I can expand/collapse replies.
   * :x: Cannot reply to a thread from index page. Clicking on "reply" does nothing.
 * save
   * :white_check_mark:  Posting a new message works properly.
@@ -463,11 +461,10 @@
   * :white_check_mark:  Editing a message works.
 * delete_message
   * :white_check_mark:  Deleting a message works.
-* update_thread_date
-  * :grey_question: Currently cannot test.
 * show_message
-  * :white_check_mark:  Page is displayed properly.
-  * :white_check_mark:  Clicking on "reply" works from here, contrary to the index page.
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: I can expand/collapse replies.
+  * :white_check_mark: Clicking on "reply" works from here, contrary to the index page.
 * messages_of_user
   * :white_check_mark:  Page is displayed properly.
 * hide_message
