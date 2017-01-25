@@ -1,16 +1,3 @@
-# Priorities
-
-* [User.save_settings](#user)
-  * :x: Settings are not applied. For instance when "Hide random sentence" is checked, the random sentence still shows up on homepage.
-* [Sentences.search](#sentences)
-  * :x: Query params are not taken into account. Search returns all sentences.
-* [Wall.index](#wall)
-  * :x: Cannot reply to a thread from index page. Clicking on "reply" does nothing.
-
--------
--------
-
-
 # Activities
 
 * adopt_sentences
@@ -44,12 +31,12 @@
 # Collections
 
 * add_sentence
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: Adding a rating to a sentence works.
 * delete_sentence
-  * :grey_question: Currently cannot test.
+  * :white_check_mark: Removing a rating from a sentence works.
 * of
-  * :white_check_mark:  Page looks fine when feature is disabled, and user has 0 sentences in collection.
-  * :grey_question: Currently cannot test the filters.
+  * :white_check_mark: Page is displayed properly.
+  * :white_check_mark: Filters are working.
 
 
 # Contributions
@@ -196,7 +183,7 @@
 * show
   * :white_check_mark: Page is displayed properly.
 * go_to_sentence
-  * :x: Doesn't go to requested sentence. Goes instead to a random sentence.
+  * :white_check_mark: Going to sentence with specific id works.
 * add
   * :white_check_mark:  If I don't have any language yet in my profile, I see the warning that tells me to add a language.
   * :white_check_mark:  If I have one or more language, I see the form to add a sentence.
@@ -215,7 +202,7 @@
 * save_translation
   * :white_check_mark: The translation is added properly.
 * search
-  * :x: Query params are not taken into account. Search returns all sentences.
+  * :white_check_mark: Search works.
 * advanced_search
   * :white_check_mark: Advanced search form is displayed properly.
 * show_all_in
@@ -378,7 +365,7 @@
   * :white_check_mark:  Saving name, country, birthday, homepage, description works properly.
 * save_settings
   * :white_check_mark: Settings are properly saved.
-  * :x: Settings are not applied. For instance when "Hide random sentence" is checked, the random sentence still shows up on homepage.
+  * :white_check_mark: Settings are properly applied.
 * save_password
   * :white_check_mark: Saving password works.
 * edit_profile
@@ -452,7 +439,7 @@
 * index
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: I can expand/collapse replies.
-  * :x: Cannot reply to a thread from index page. Clicking on "reply" does nothing.
+  * :white_check_mark: Clicking on "reply" opens the reply form, and I can submit a reply.
 * save
   * :white_check_mark:  Posting a new message works properly.
 * save_inside
@@ -464,7 +451,7 @@
 * show_message
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: I can expand/collapse replies.
-  * :white_check_mark: Clicking on "reply" works from here, contrary to the index page.
+  * :white_check_mark: Clicking on "reply" opens the reply form, and I can submit a reply.
 * messages_of_user
   * :white_check_mark:  Page is displayed properly.
 * hide_message
