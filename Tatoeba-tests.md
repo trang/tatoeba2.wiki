@@ -8,7 +8,7 @@
   * [Transcriptions](#transcriptions)
 
 * Stuff we can fix after deploying on prod
-  * [Imports](#imports): it's not used often, and mass imports can wait, we're not in a race to get more sentences.
+  * [Imports](#imports): it's not used often, it can only be used by admins, and mass imports can wait, we're not in a race to get more sentences.
   * [Tools](#tools) and [Sinograms](#sinograms): the "Tools" page is not reachable from anywhere on the UI. These tools are rarely (if not never) used by users so there's no pressure to fix them quick.
 
 
