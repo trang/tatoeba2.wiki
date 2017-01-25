@@ -237,9 +237,11 @@
 * index
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
+  * :x: Search doesn't work.
 * collaborative
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
+  * :x: Search doesn't work.
 * show
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
@@ -421,17 +423,17 @@
 # Vocabulary
 
 * of
-  * :grey_question: Can't test.
+  * :white_check_mark: Page is displayed properly-
 * add
   * :white_check_mark: Page is displayed properly.
 * add_sentences
-  * :grey_question: Can't test case when there are vocabulary items.
+  * :white_check_mark: Page is displayed properly.
 * save
-  * :x: 400 Bad request
+  * :white_check_mark: I can add new vocabulary items.
 * remove
-  * :grey_question: Can't test.
+  * :white_check_mark: I can remove vocabulary items from my list.
 * save_sentence
-  * :grey_question: Can't test.
+  * :white_check_mark: Sentences are added properly. Count for vocabulary item is updated.
 
 
 # Wall
