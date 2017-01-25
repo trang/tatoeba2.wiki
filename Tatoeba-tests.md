@@ -1,3 +1,17 @@
+# Priorities
+
+* Stuff we need to fix before deploying on prod
+  * [PrivateMessages](#privatemessages)
+  * [Sentences](#sentences)
+  * [SentencesLists](#sentenceslists)
+  * [Tags](#tags)
+  * [Transcriptions](#transcriptions)
+
+* Stuff we can fix after deploying on prod
+  * [Imports](#imports): it's not used often, and mass imports can wait, we're not in a race to get more sentences.
+  * [Tools](#tools) and [Sinograms](#sinograms): the "Tools" page is not reachable from anywhere on the UI. These tools are rarely (if not never) used by users so there's no pressure to fix them quick.
+
+
 # Activities
 
 * adopt_sentences
