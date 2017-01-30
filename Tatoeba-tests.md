@@ -284,7 +284,7 @@
 * download
   * :white_check_mark: Page is displayed properly.
 * export_to_csv
-  * :x: The request has been black-holed
+  * :white_check_mark: CSV file is generated properly.
 
 
 # Sinograms
@@ -362,11 +362,11 @@
 * view
   * :grey_question: I'm not sure what this does.
 * reset
-  * :grey_question: Can't test.
+  * :x: The request has been black-holed
 * save
-  * :x: 400 Bad request
+  * :white_check_mark: Saving/editing a transcription works properly.
 * of
-  * :grey_question: Can't test.
+  * :white_check_mark: Page is displayed properly.
 
 
 # User
