@@ -277,7 +277,6 @@
   * :warning: I think we don't use this anymore.
 * set_option
   * :white_check_mark: Options are saved properly.
-  * :x: Inactive lists ("Who can add/remove sentences" -> "No one") not working. The option is saved, but is not applied: the user can still add sentences to the list.
 * download
   * :white_check_mark: Page is displayed properly.
 * export_to_csv
