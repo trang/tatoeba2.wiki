@@ -1,7 +1,6 @@
 # Priorities
 
 * Stuff we need to fix before deploying on prod
-  * [PrivateMessages](#privatemessages)
   * [Sentences](#sentences)
   * [SentencesLists](#sentenceslists)
   * [Tags](#tags)
@@ -30,10 +29,11 @@
   * :white_check_mark:  The page is accessible only to admins.
   * :grey_question: Currently cannot test the page, haven't configured stuff for audio.
 * index
-  * :white_check_mark:  Page shows up properly when there's no audio.
-  * :grey_question: Currently cannot test when there's audio.
+  * :white_check_mark: Page shows up properly.
+  * :white_check_mark: Pagination works.
+  * :white_check_mark: Language filter works.
 * save_settings
-  * :grey_question: Currently cannot test.
+  * :x: The request has been black-holed
 
 
 # Autocompletions
@@ -123,10 +123,8 @@
   * :white_check_mark:  Redirects to inbox.
 * folder
   * :white_check_mark:  Each folder shows correct title.
-  * :warning: In Inbox and Trash: `Undefined index: draft_recpts`
 * send
   * :white_check_mark: Private message is saved properly when "Send".
-  * :x: Saving as draft doesn't work.
 * show
   * :white_check_mark: Page is properly displayed.
 * empty_folder
@@ -135,7 +133,6 @@
   * :white_check_mark: PM is moved to Trash.
 * restore
   * :white_check_mark: PM is restored properly for "Inbox" messages.
-  * :x: PM is not restored for "Sent" messages.
 * mark
   * :white_check_mark: Marking as unread works.
 * write
@@ -242,8 +239,8 @@
 * edit_correctness
   * :white_check_mark: Changing correctness works.
 * edit_audio
-  * :x: Leads to a "Database Error" when trying to save with an owner. It messes up every page where the sentence is displayed.
   * :x: Doesn't save when just selected "yes" without entering an owner.
+  * :white_check_mark: Saves properly if the owner is filled.
 
 
 # SentencesLists
