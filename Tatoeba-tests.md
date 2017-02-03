@@ -1,14 +1,22 @@
 # Priorities
 
-* Stuff we need to fix before deploying on prod
-  * [Sentences](#sentences)
-  * [SentencesLists](#sentenceslists)
-  * [Tags](#tags)
-  * [Transcriptions](#transcriptions)
+### Stuff we need to fix before deploying on prod
+* [Audio](#audio)
+  * save_settings // :x: The request has been black-holed
+* [Sentences](#sentences)
+  * edit_audio // :x: Doesn't save when just selected "yes" without entering an owner.
+* [SentencesLists](#sentenceslists)
+  * index // :x: Search doesn't work.
+  * collaborative // :x: Search doesn't work.
+  * of_user // :x: Search doesn't work.
+* [Tags](#tags)
+  * view_all // :x: Search doesn't work.
+* [Transcriptions](#transcriptions)
+  * reset // :x: The request has been black-holed
 
-* Stuff we can fix after deploying on prod
-  * [Imports](#imports): it's not used often, it can only be used by admins, and mass imports can wait, we're not in a race to get more sentences.
-  * [Tools](#tools) and [Sinograms](#sinograms): the "Tools" page is not reachable from anywhere on the UI. These tools are rarely (if not never) used by users so there's no pressure to fix them quick.
+### Stuff we can fix after deploying on prod
+* [Imports](#imports): it's not used often, it can only be used by admins, and mass imports can wait, we're not in a race to get more sentences.
+* [Tools](#tools) and [Sinograms](#sinograms): the "Tools" page is not reachable from anywhere on the UI. These tools are rarely (if not never) used by users so there's no pressure to fix them quick.
 
 
 # Activities
