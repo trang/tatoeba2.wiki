@@ -1,20 +1,5 @@
-# Priorities
+# Stuff we can fix after deploying on prod
 
-### Stuff we need to fix before deploying on prod
-* [Audio](#audio)
-  * save_settings // :x: The request has been black-holed
-* [Sentences](#sentences)
-  * edit_audio // :x: Doesn't save when just selected "yes" without entering an owner.
-* [SentencesLists](#sentenceslists)
-  * index // :x: Search doesn't work.
-  * collaborative // :x: Search doesn't work.
-  * of_user // :x: Search doesn't work.
-* [Tags](#tags)
-  * view_all // :x: Search doesn't work.
-* [Transcriptions](#transcriptions)
-  * reset // :x: The request has been black-holed
-
-### Stuff we can fix after deploying on prod
 * [Imports](#imports): it's not used often, it can only be used by admins, and mass imports can wait, we're not in a race to get more sentences.
 * [Tools](#tools) and [Sinograms](#sinograms): the "Tools" page is not reachable from anywhere on the UI. These tools are rarely (if not never) used by users so there's no pressure to fix them quick.
 
@@ -41,7 +26,7 @@
   * :white_check_mark: Pagination works.
   * :white_check_mark: Language filter works.
 * save_settings
-  * :x: The request has been black-holed
+  * :white_check_mark: Saving license for audio works.
 
 
 # Autocompletions
@@ -247,7 +232,7 @@
 * edit_correctness
   * :white_check_mark: Changing correctness works.
 * edit_audio
-  * :x: Doesn't save when just selected "yes" without entering an owner.
+  * :white_check_mark: Doesn't save when just selected "yes" without entering an owner (I figured this is intentional).
   * :white_check_mark: Saves properly if the owner is filled.
 
 
@@ -256,11 +241,11 @@
 * index
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
-  * :x: Search doesn't work.
+  * :white_check_mark: Search works.
 * collaborative
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
-  * :x: Search doesn't work.
+  * :white_check_mark: Search works.
 * show
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
@@ -278,7 +263,7 @@
 * of_user
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
-  * :x: Search doesn't work.
+  * :white_check_mark: Search works.
 * add_new_sentence_to_list
   * :white_check_mark: New sentence is added properly.
 * set_as_public
@@ -328,7 +313,7 @@
 * view_all
   * :white_check_mark: Page is displayed properly.
   * :white_check_mark: Sorting works.
-  * :x: Search doesn't work. There's some error `Notice (8): Indirect modification of overloaded property TagsController::$paginate has no effect [APP/Controller/TagsController.php, line 175]`
+  * :white_check_mark: Search works.
 * remove_tag_from_sentence
   * :white_check_mark: Tag is removed properly.
 * remove_tag_of_sentence_from_tags_show
@@ -366,7 +351,7 @@
 * view
   * :grey_question: I'm not sure what this does.
 * reset
-  * :x: The request has been black-holed
+  * :white_check_mark: Resetting transcription works.
 * save
   * :white_check_mark: Saving/editing a transcription works properly.
 * of
