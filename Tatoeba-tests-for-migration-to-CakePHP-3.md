@@ -180,3 +180,32 @@
 * set_option ✔️ 
 * [download](https://dev.tatoeba.org/eng/sentences_lists/download/7358) ✔️ 
 * export_to_csv ✔️ 
+
+# StatsController
+
+* [sentences_by_language](https://dev.tatoeba.org/eng/stats/sentences_by_language) ✔️ 
+* [users_languages](https://dev.tatoeba.org/eng/stats/users_languages) ✔️ 
+* [native_speakers](https://dev.tatoeba.org/eng/stats/native_speakers) ✔️ 
+
+# TagsController
+
+* add_tag_post ✔️ 
+* add_tag ⚠️ 
+  * `Tag 'OK' already exists for sentence #358607, or cannot be added` even though tag was not added. This applies to any tag, not just the OK tag.
+* [view_all](https://dev.tatoeba.org/eng/tags/view_all) ✔️ 
+  * Search works.
+* remove_tag_from_sentence ✔️ 
+* remove_tag_of_sentence_from_tags_show ✔️ 
+* [show_sentences_with_tag/{tagId}](https://dev.tatoeba.org/eng/tags/show_sentences_with_tag/9482) ✔️ 
+* search ⚠️ 
+  * Total not properly displayed in title 
+
+# ToolsController
+
+No need to test. We're probably removing this for good.
+
+# TranscriptionsController
+
+* view ❌ 
+* save ❌ 
+* [of/{user}](https://dev.tatoeba.org/eng/transcriptions/of/gillux) ✔️ 
