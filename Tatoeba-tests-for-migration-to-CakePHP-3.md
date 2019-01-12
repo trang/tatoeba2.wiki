@@ -253,3 +253,16 @@ No need to test. We're probably removing this for good.
 * save ✔️ 
 * remove ✔️ 
 * save_sentence ✔️ 
+
+# WallController
+
+* [index](https://dev.tatoeba.org/eng/wall/index) ✔️ 
+* save ✔️ 
+* save_inside ✔️ 
+* edit ✔️ 
+* delete_message ✔️ 
+* [show_message/{id}](https://dev.tatoeba.org/eng/wall/show_message/18) ✔️ 
+* [messages_of_user/{userId](https://dev.tatoeba.org/eng/wall/messages_of_user/Guybrush88) ✔️ 
+* hide_message ✔️ 
+* unhide_message ✔️ 
+
