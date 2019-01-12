@@ -145,7 +145,7 @@
   * Owner criteria not working.
   * Tags criteria not working.
 * advanced_search ✔️
-* [show_all_in/{lang}/{translationsLang}}(https://dev.tatoeba.org/eng/sentences/show_all_in/eng/none) ✔️ 
+* [show_all_in/{lang}/{translationsLang}](https://dev.tatoeba.org/eng/sentences/show_all_in/eng/none) ✔️ 
   * Filters are working.
 * [random](https://dev.tatoeba.org/eng/sentences/show/random) ✔️ 
 * [of_user/{user}](https://dev.tatoeba.org/eng/sentences/of_user/TRANG) ✔️ 
