@@ -161,5 +161,22 @@
 * edit_audio ❌ 
 * edit_license ✔️ 
 
+# SentencesListsController
 
-  
+* [index](https://dev.tatoeba.org/eng/sentences_lists/index) ✔️  
+  * Search works.
+* [collaborative](https://dev.tatoeba.org/eng/sentences_lists/collaborative) ✔️ 
+  * Search works.
+* [show/{listId}](https://dev.tatoeba.org/eng/sentences_lists/show/3584) ❌  
+  * "Show translations" filter not working with new design.
+* add ❌ 
+* save_name ✔️ 
+* delete ❌ 
+* add_sentence_to_list ❌ 
+  * Is deleting all other sentences in the list and keeps only the one being added.
+* remove_sentence_from_list ✔️ 
+* [of_user/{user}](https://dev.tatoeba.org/eng/sentences_lists/of_user/sysko) ✔️
+* add_new_sentence_to_list ❌ 
+* set_option ✔️ 
+* [download](https://dev.tatoeba.org/eng/sentences_lists/download/7358) ✔️ 
+* export_to_csv ✔️ 
