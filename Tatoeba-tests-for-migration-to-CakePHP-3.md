@@ -42,3 +42,26 @@
   * Filtering by language works.
 * [activity_timeline](https://dev.tatoeba.org/eng/contributions/activity_timeline) ✔️
 * [of/{user}](https://dev.tatoeba.org/eng/contributions/of_user/TRANG) ✔️
+
+# FavoritesController
+
+* [of_user/{user}](https://dev.tatoeba.org/eng/favorites/of_user/TRANG) ⚠️ 
+  * Is missing the "X" next to each sentence, to remove from favorites.
+* add_favorite - Can be tested by clicking the favorite button from sentence menu ✔️ 
+* remove_favorite Can be tested by clicking the favorite button from sentence menu ✔️
+
+# ImportsController
+
+* import_single_sentences ❌ 
+* import_sentences_with_translation ❌ 
+
+**Notes:** probably won't take care of this before the migrated version is stable.
+
+# LicensingController
+
+* [switch_my_sentences](https://tatoeba.org/eng/licensing/switch_my_sentences) ✔️
+
+# LinksController
+
+* add ✔️ - Can be tested (as advanced contributor or higher) by clicking the link button next to a translation
+* delete ✔️ - Can be tested (as advanced contributor or higher) by clicking the link button next to a translation
