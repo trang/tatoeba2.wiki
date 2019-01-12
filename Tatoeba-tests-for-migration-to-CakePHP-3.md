@@ -6,6 +6,24 @@
 * [translate_sentences](https://dev.tatoeba.org/eng/activities/translate_sentences) ✔️
   - Default order is random
   - Form works
-* [translate_sentences_of](https://dev.tatoeba.org/eng/activities/translate_sentences_of/TRANG)
+* [translate_sentences_of/{user}](https://dev.tatoeba.org/eng/activities/translate_sentences_of/TRANG) ✔️
   - Filtering by language works
-  - Error message if username doesn't exist
+  - Error message if username [doesn't exist](https://dev.tatoeba.org/eng/activities/translate_sentences_of/sdfsdfsf)
+
+# AudioController
+
+* [import](https://dev.tatoeba.org/eng/audio/import) ❌ 
+  * Not migrated yet.
+* [index](https://dev.tatoeba.org/eng/audio/index) ✔️
+  * Filtering by language works
+* [of/{user}](https://dev.tatoeba.org/eng/audio/of/CK) ⚠️ 
+  * Need to check the license info
+* save_settings ❌
+  * Not migrated yet.
+
+# AutocompletionsController
+
+* [request](https://dev.tatoeba.org/eng/autocompletions/request/am) ❔ 
+  * Can't test, need to install suggestd.
+
+
