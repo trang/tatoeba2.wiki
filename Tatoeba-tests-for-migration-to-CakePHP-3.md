@@ -86,7 +86,7 @@
   * [Drafts](https://dev.tatoeba.org/eng/private_messages/folder/Drafts) ok
   * [Sent](https://dev.tatoeba.org/eng/private_messages/folder/Sent) ok
   * [Trash](https://dev.tatoeba.org/eng/private_messages/folder/Trash) ok
-* send :x:
+* send ❌ 
   * Tried to send a PM to `trangtest123`, it didn't work.
 * show ✔️
 * empty_folder ✔️
@@ -111,3 +111,19 @@
 * last_modified ❌ 
 
 **Note:** probably won't take care of this before the migrated version is stable.
+
+# SentenceCommentsController
+
+* [index](https://dev.tatoeba.org/eng/sentence_comments/index)
+  * Filtering by language works.
+* [show/{sentenceId}](https://dev.tatoeba.org/eng/sentence_comments/show/1) ❌ 
+  * Should redirect to sentence page of sentence #1.
+* save ✔️ 
+* edit ✔️ 
+  * Time of editing appears on the comment header.
+* delete_comment ✔️ 
+* [of_user/{user}](https://dev.tatoeba.org/eng/sentence_comments/of_user/Guybrush88) ✔️ 
+* [on_sentences_of_user/{user}](https://dev.tatoeba.org/eng/sentence_comments/on_sentences_of_user/Guybrush88) ❌ 
+  * Buttons in comment menu don't have the proper ID.
+* hide_message ✔️ 
+* unhide_message ✔️ 
