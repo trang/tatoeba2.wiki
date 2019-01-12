@@ -127,3 +127,39 @@
   * Buttons in comment menu don't have the proper ID.
 * hide_message ✔️ 
 * unhide_message ✔️ 
+
+# SentencesController
+
+* [show/{sentenceId}](https://dev.tatoeba.org/eng/sentences/show/1) ⚠️ 
+  * Audio radio button not properly selected.
+* go_to_sentence ✔️ - Can be tested from the "Show sentence #:" input on sentence's page
+* [add](https://dev.tatoeba.org/eng/sentences/add) ✔️ 
+* delete ✔️
+  * Regular users cannot delete other users sentences.
+* add_an_other_sentence ✔️
+* edit_sentence ✔️
+* adopt ✔️
+* let_go ✔️
+* save_translation ✔️
+* search ⚠️ 
+  * Owner criteria not working.
+  * Tags criteria not working.
+* advanced_search ✔️
+* [show_all_in/{lang}/{translationsLang}}(https://dev.tatoeba.org/eng/sentences/show_all_in/eng/none) ✔️ 
+  * Filters are working.
+* [random](https://dev.tatoeba.org/eng/sentences/show/random) ✔️ 
+* [of_user/{user}](https://dev.tatoeba.org/eng/sentences/of_user/TRANG) ✔️ 
+  * Filtering by language works.
+* change_language ✔️ 
+* get_neighbors_for_ajax ⚠️ 
+  * "Language for previous, next or random sentence" doesn't work
+* import ⚠️ 
+  * Page displays properly but the features are not migrated yet.
+* [with_audio](https://dev.tatoeba.org/eng/sentences/with_audio) ✔️ 
+  * Filter by language works.
+* edit_correctness ❌ 
+* edit_audio ❌ 
+* edit_license ✔️ 
+
+
+  
