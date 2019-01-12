@@ -18,7 +18,7 @@
   * Filtering by language works
 * [of/{user}](https://dev.tatoeba.org/eng/audio/of/CK) ⚠️ 
   * Need to check the license info
-* save_settings ❌
+* save_settings ❌ - Can be tested from [audio/of/{current_user}](https://dev.tatoeba.org/eng/audio/of/TRANG) page
   * Not migrated yet.
 
 # AutocompletionsController
@@ -26,4 +26,19 @@
 * [request](https://dev.tatoeba.org/eng/autocompletions/request/am) ❔ 
   * Can't test, need to install suggestd.
 
+# CollectionsController
 
+* add_sentence ✔️ - can be tested from the rating buttons on sentence menu
+* delete_sentence ✔️ - can be tested from the rating buttons on sentence menu
+* [of/{user}](https://dev.tatoeba.org/eng/collections/of/TRANG) ✔️
+  * Sorting works.
+  * Filtering works.
+
+# ContributionsController
+
+* [index](https://dev.tatoeba.org/eng/contributions/index) ✔️
+  * Filtering by language works.
+* [latest](https://dev.tatoeba.org/eng/contributions/latest) ✔️
+  * Filtering by language works.
+* [activity_timeline](https://dev.tatoeba.org/eng/contributions/activity_timeline) ✔️
+* [of/{user}](https://dev.tatoeba.org/eng/contributions/of_user/TRANG) ✔️
