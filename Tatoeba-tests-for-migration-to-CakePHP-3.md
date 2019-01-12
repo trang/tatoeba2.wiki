@@ -209,3 +209,47 @@ No need to test. We're probably removing this for good.
 * view ❌ 
 * save ❌ 
 * [of/{user}](https://dev.tatoeba.org/eng/transcriptions/of/gillux) ✔️ 
+
+# UserController
+
+* [profile/{user}](https://dev.tatoeba.org/eng/user/profile/TRANG) ✔️ 
+* save_image ✔️ 
+* remove_image ✔️ 
+* save_basic ✔️ 
+* save_settings ✔️ 
+* save_password ✔️ 
+* edit_profile ✔️ 
+* settings ✔️ 
+* language ✔️ 
+
+# UsersController
+
+* [index](https://dev.tatoeba.org/eng/users/index) ❌ 
+* edit ✔️ 
+* delete ✔️ 
+* [login](https://dev.tatoeba.org/eng/users/login) ✔️ 
+* check_login ✔️ 
+* logout ✔️ 
+* [register](https://dev.tatoeba.org/eng/users/register) ✔️ 
+* new_password ✔️ 
+* search ✔️ 
+* [show/{userId}](https://dev.tatoeba.org/eng/users/show/5) ✔️ 
+* [all](https://dev.tatoeba.org/eng/users/all) ✔️ 
+* check_username ✔️ 
+* check_email ✔️ 
+* [for_language/{lang}](https://dev.tatoeba.org/eng/users/for_language/eng) ✔️ 
+
+# UsersLanguagesController
+
+* save ✔️ 
+* delete ✔️ 
+
+# VocabularyController
+
+* [of/{user}](https://dev.tatoeba.org/eng/vocabulary/of/TRANG) ✔️ 
+* [add](https://dev.tatoeba.org/eng/vocabulary/add) ✔️ 
+* [add_sentences](https://dev.tatoeba.org/eng/vocabulary/add_sentences) ✔️ 
+  * Filtering by language works.
+* save ✔️ 
+* remove ✔️ 
+* save_sentence ✔️ 
