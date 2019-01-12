@@ -65,3 +65,16 @@
 
 * add ✔️ - Can be tested (as advanced contributor or higher) by clicking the link button next to a translation
 * delete ✔️ - Can be tested (as advanced contributor or higher) by clicking the link button next to a translation
+
+# PagesController
+
+* [index](https://dev.tatoeba.org/eng/index) ✔️
+  * Is different if authenticated or not
+* [about](https://dev.tatoeba.org/eng/about) ✔️
+* [contact](https://dev.tatoeba.org/eng/contact) ✔️
+* [help](https://dev.tatoeba.org/eng/help) ✔️
+* [downloads](https://dev.tatoeba.org/eng/downloads) ✔️
+* [terms_of_use](https://dev.tatoeba.org/eng/terms_of_use) ✔️
+* faq ✔️
+  * Redirects to wiki.
+* [donate](https://dev.tatoeba.org/eng/donate) ✔️
