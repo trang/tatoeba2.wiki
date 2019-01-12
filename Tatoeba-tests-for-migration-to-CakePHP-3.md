@@ -78,3 +78,19 @@
 * faq ✔️
   * Redirects to wiki.
 * [donate](https://dev.tatoeba.org/eng/donate) ✔️
+
+# PrivateMessagesController
+
+* folder ✔️
+  * [Inbox](https://dev.tatoeba.org/eng/private_messages/folder/Inbox) ok
+  * [Drafts](https://dev.tatoeba.org/eng/private_messages/folder/Drafts) ok
+  * [Sent](https://dev.tatoeba.org/eng/private_messages/folder/Sent) ok
+  * [Trash](https://dev.tatoeba.org/eng/private_messages/folder/Trash) ok
+* send :x:
+  * Tried to send a PM to `trangtest123`, it didn't work.
+* show ✔️
+* empty_folder ✔️
+* delete ✔️
+* restore ✔️
+* mark ✔️
+* write ✔️
