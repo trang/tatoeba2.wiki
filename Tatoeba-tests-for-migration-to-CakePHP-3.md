@@ -94,3 +94,20 @@
 * restore ✔️
 * mark ✔️
 * write ✔️
+
+# SController
+
+* [s/{id}](https://dev.tatoeba.org/eng/s/s/123) ❌ 
+  * Translations not displayed.
+
+# SentenceAnnotationsController
+
+* index ❌ 
+* show ❌ 
+* save ❌ 
+* delete ❌ 
+* search ❌ 
+* replace ❌ 
+* last_modified ❌ 
+
+**Note:** probably won't take care of this before the migrated version is stable.
