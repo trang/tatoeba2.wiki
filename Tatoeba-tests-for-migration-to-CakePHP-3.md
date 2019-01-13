@@ -167,16 +167,16 @@
   * Search works.
 * [collaborative](https://dev.tatoeba.org/eng/sentences_lists/collaborative) ✔️ 
   * Search works.
-* [show/{listId}](https://dev.tatoeba.org/eng/sentences_lists/show/3584) ❌  
+* [show/{listId}](https://dev.tatoeba.org/eng/sentences_lists/show/3584) ✔️   
   * "Show translations" filter not working with new design.
-* add ❌ 
+* add ✔️  
 * save_name ✔️ 
-* delete ❌ 
-* add_sentence_to_list ❌ 
-  * Is deleting all other sentences in the list and keeps only the one being added.
+* delete ✔️  
+* add_sentence_to_list ✔️ 
 * remove_sentence_from_list ✔️ 
 * [of_user/{user}](https://dev.tatoeba.org/eng/sentences_lists/of_user/sysko) ✔️
-* add_new_sentence_to_list ❌ 
+* add_new_sentence_to_list ⚠️ 
+  * Editing the sentence or deleting it right after it was added doesn't work.
 * set_option ✔️ 
 * [download](https://dev.tatoeba.org/eng/sentences_lists/download/7358) ✔️ 
 * export_to_csv ✔️ 
