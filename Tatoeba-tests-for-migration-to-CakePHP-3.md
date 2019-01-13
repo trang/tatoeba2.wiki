@@ -116,15 +116,13 @@
 
 * [index](https://dev.tatoeba.org/eng/sentence_comments/index)
   * Filtering by language works.
-* [show/{sentenceId}](https://dev.tatoeba.org/eng/sentence_comments/show/1) ❌ 
-  * Should redirect to sentence page of sentence #1.
+* [show/{sentenceId}](https://dev.tatoeba.org/eng/sentence_comments/show/1) ✔️  
 * save ✔️ 
 * edit ✔️ 
   * Time of editing appears on the comment header.
 * delete_comment ✔️ 
 * [of_user/{user}](https://dev.tatoeba.org/eng/sentence_comments/of_user/Guybrush88) ✔️ 
-* [on_sentences_of_user/{user}](https://dev.tatoeba.org/eng/sentence_comments/on_sentences_of_user/Guybrush88) ❌ 
-  * Buttons in comment menu don't have the proper ID.
+* [on_sentences_of_user/{user}](https://dev.tatoeba.org/eng/sentence_comments/on_sentences_of_user/Guybrush88) ✔️ 
 * hide_message ✔️ 
 * unhide_message ✔️ 
 
@@ -157,8 +155,8 @@
   * Page displays properly but the features are not migrated yet.
 * [with_audio](https://dev.tatoeba.org/eng/sentences/with_audio) ✔️ 
   * Filter by language works.
-* edit_correctness ❌ 
-* edit_audio ❌ 
+* edit_correctness ✔️  
+* edit_audio ✔️  
 * edit_license ✔️ 
 
 # SentencesListsController
@@ -197,8 +195,7 @@
 * remove_tag_from_sentence ✔️ 
 * remove_tag_of_sentence_from_tags_show ✔️ 
 * [show_sentences_with_tag/{tagId}](https://dev.tatoeba.org/eng/tags/show_sentences_with_tag/9482) ✔️ 
-* search ⚠️ 
-  * Total not properly displayed in title 
+* search ✔️  
 
 # ToolsController  
 
@@ -224,7 +221,7 @@
 
 # UsersController
 
-* [index](https://dev.tatoeba.org/eng/users/index) ❌ 
+* [index](https://dev.tatoeba.org/eng/users/index) ✔️  
 * edit ✔️ 
 * delete ✔️ 
 * [login](https://dev.tatoeba.org/eng/users/login) ✔️ 
