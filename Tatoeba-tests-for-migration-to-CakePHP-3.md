@@ -139,7 +139,7 @@
 * adopt ✔️
 * let_go ✔️
 * save_translation ✔️
-* search ⚠️ 
+* search ✔️ 
   * Owner criteria not working.
   * Tags criteria not working.
 * advanced_search ✔️
@@ -173,8 +173,7 @@
 * add_sentence_to_list ✔️ 
 * remove_sentence_from_list ✔️ 
 * [of_user/{user}](https://dev.tatoeba.org/eng/sentences_lists/of_user/sysko) ✔️
-* add_new_sentence_to_list ⚠️ 
-  * Editing the sentence or deleting it right after it was added doesn't work.
+* add_new_sentence_to_list ✔️ 
 * set_option ✔️ 
 * [download](https://dev.tatoeba.org/eng/sentences_lists/download/7358) ✔️ 
 * export_to_csv ✔️ 
