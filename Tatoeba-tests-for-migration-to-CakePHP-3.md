@@ -43,8 +43,7 @@
 
 # FavoritesController
 
-* [of_user/{user}](https://dev.tatoeba.org/eng/favorites/of_user/TRANG) ⚠️ 
-  * Is missing the "X" next to each sentence, to remove from favorites.
+* [of_user/{user}](https://dev.tatoeba.org/eng/favorites/of_user/TRANG) ✔️ 
 * add_favorite - Can be tested by clicking the favorite button from sentence menu ✔️ 
 * remove_favorite Can be tested by clicking the favorite button from sentence menu ✔️
 
@@ -84,8 +83,7 @@
   * [Drafts](https://dev.tatoeba.org/eng/private_messages/folder/Drafts) ok
   * [Sent](https://dev.tatoeba.org/eng/private_messages/folder/Sent) ok
   * [Trash](https://dev.tatoeba.org/eng/private_messages/folder/Trash) ok
-* send ❌ 
-  * Tried to send a PM to `trangtest123`, it didn't work.
+* send ✔️ 
 * show ✔️
 * empty_folder ✔️
 * delete ✔️
@@ -95,8 +93,7 @@
 
 # SController
 
-* [s/{id}](https://dev.tatoeba.org/eng/s/s/123) ❌ 
-  * Translations not displayed.
+* [s/{id}](https://dev.tatoeba.org/eng/s/s/123) ✔️ 
 
 # SentenceAnnotationsController
 
@@ -146,8 +143,7 @@
 * [of_user/{user}](https://dev.tatoeba.org/eng/sentences/of_user/TRANG) ✔️ 
   * Filtering by language works.
 * change_language ✔️ 
-* get_neighbors_for_ajax ⚠️ 
-  * "Language for previous, next or random sentence" doesn't work
+* get_neighbors_for_ajax ✔️ 
 * import ⚠️ 
   * Page displays properly but the features are not migrated yet.
 * [with_audio](https://dev.tatoeba.org/eng/sentences/with_audio) ✔️ 
@@ -184,8 +180,7 @@
 # TagsController
 
 * add_tag_post ✔️ 
-* add_tag ⚠️ 
-  * `Tag 'OK' already exists for sentence #358607, or cannot be added` even though tag was not added. This applies to any tag, not just the OK tag.
+* add_tag ✔️
 * [view_all](https://dev.tatoeba.org/eng/tags/view_all) ✔️ 
   * Search works.
 * remove_tag_from_sentence ✔️ 
