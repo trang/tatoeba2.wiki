@@ -16,10 +16,8 @@
   * Not migrated yet.
 * [index](https://dev.tatoeba.org/eng/audio/index) ✔️
   * Filtering by language works
-* [of/{user}](https://dev.tatoeba.org/eng/audio/of/CK) ⚠️ 
-  * Need to check the license info
-* save_settings ❌ - Can be tested from [audio/of/{current_user}](https://dev.tatoeba.org/eng/audio/of/TRANG) page
-  * Not migrated yet.
+* [of/{user}](https://dev.tatoeba.org/eng/audio/of/CK) ✔️
+* save_settings ✔️ - Can be tested from [audio/of/{current_user}](https://dev.tatoeba.org/eng/audio/of/TRANG) page
 
 # AutocompletionsController
 
@@ -128,8 +126,7 @@
 
 # SentencesController
 
-* [show/{sentenceId}](https://dev.tatoeba.org/eng/sentences/show/1) ⚠️ 
-  * Audio radio button not properly selected.
+* [show/{sentenceId}](https://dev.tatoeba.org/eng/sentences/show/1) ✔️ 
 * go_to_sentence ✔️ - Can be tested from the "Show sentence #:" input on sentence's page
 * [add](https://dev.tatoeba.org/eng/sentences/add) ✔️ 
 * delete ✔️
@@ -261,4 +258,3 @@
 * [messages_of_user/{userId}](https://dev.tatoeba.org/eng/wall/messages_of_user/Guybrush88) ✔️ 
 * hide_message ✔️ 
 * unhide_message ✔️ 
-
