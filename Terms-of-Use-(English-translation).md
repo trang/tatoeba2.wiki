@@ -1,3 +1,12 @@
+Below is the English translation of the [Terms of Use](https://tatoeba.org/eng/terms_of_use) of Tatoeba.
+
+If you'd like to help improve this translation, you can [join the project on Transifex](https://www.transifex.com/tatoeba/tatoeba-terms-of-use/) where you would be able to edit the translation directly. 
+
+Alternatively, you can report mistakes on the Wall, preferably under this thread: https://tatoeba.org/eng/wall/show_message/31520#message_3152.
+
+
+-----------------
+
 <div>
 <h1 data-tx-text="90c4eb8f477e277ade20d014eadc352d_se">Terms of Use</h1>
 
